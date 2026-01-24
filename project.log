@@ -252,3 +252,51 @@
 2026-01-24 00:16:26 | INFO | P02 | WROTE file: case_03.txt
 2026-01-24 00:16:26 | INFO | P02 | Waiting 1 seconds...
 2026-01-24 00:16:27 | INFO | P02 | END main()
+2026-01-24 00:24:25 | INFO | P02 | === RUN START ===
+2026-01-24 00:24:25 | INFO | P02 | project=Automation: Creating Files with Repetition Patterns
+2026-01-24 00:24:25 | INFO | P02 | repo_dir=caleb-owens-python-project-2
+2026-01-24 00:24:25 | INFO | P02 | python=3.14.2
+2026-01-24 00:24:25 | INFO | P02 | os=Windows 11
+2026-01-24 00:24:25 | INFO | P02 | shell=powershell
+2026-01-24 00:24:25 | INFO | P02 | cwd=.
+2026-01-24 00:24:25 | INFO | P02 | github_actions=False
+2026-01-24 00:24:25 | INFO | P02 | START main()
+2026-01-24 00:24:25 | INFO | P02 | START FUNCTION 1: create_files_from_numeric_range()
+2026-01-24 00:24:25 | INFO | P02 | Starting year: 2023
+2026-01-24 00:24:25 | INFO | P02 | Ending year: 2026
+2026-01-24 00:24:25 | INFO | P02 | WROTE file: caleb_owens_year_2023.txt
+2026-01-24 00:24:25 | INFO | P02 | WROTE file: caleb_owens_year_2024.txt
+2026-01-24 00:24:25 | INFO | P02 | WROTE file: caleb_owens_year_2025.txt
+2026-01-24 00:24:25 | INFO | P02 | WROTE file: caleb_owens_year_2026.txt
+2026-01-24 00:24:25 | INFO | P02 | START FUNCTION 2: create_files_from_list()
+2026-01-24 00:24:25 | INFO | P02 | Color list =['mulberry', 'lilac', 'plum']
+2026-01-24 00:24:25 | INFO | P02 | WROTE file: caleb_owens_mulberry.txt
+2026-01-24 00:24:25 | INFO | P02 | WROTE file: caleb_owens_lilac.txt
+2026-01-24 00:24:25 | INFO | P02 | WROTE file: caleb_owens_plum.txt
+2026-01-24 00:24:25 | INFO | P02 | START FUNCTION 3: create_files_using_list_comprehension()
+2026-01-24 00:24:25 | INFO | P02 | WHY: Use list comprehension to TRANSFORM a list into a new list.
+2026-01-24 00:24:25 | INFO | P02 | WHY: They are super compact list transformations.
+2026-01-24 00:24:25 | INFO | P02 | Read it as <do this logic> FOR each <item> IN <list>.
+2026-01-24 00:24:25 | INFO | P02 | Color list =['slate', 'indigo', 'cobalt']
+2026-01-24 00:24:25 | INFO | P02 | WROTE file: caleb_owens_favorite_slate.txt
+2026-01-24 00:24:25 | INFO | P02 | WROTE file: caleb_owens_favorite_indigo.txt
+2026-01-24 00:24:25 | INFO | P02 | WROTE file: caleb_owens_favorite_cobalt.txt
+2026-01-24 00:24:25 | INFO | P02 | START FUNCTION 4: create_files_periodically()
+2026-01-24 00:24:25 | INFO | P02 | WHY: Use while loop for REPETITIVE tasks with a WAIT or DELAY.
+2026-01-24 00:24:25 | INFO | P02 | Waiting seconds between files: 2
+2026-01-24 00:24:25 | INFO | P02 | Number of files to create: 7
+2026-01-24 00:24:25 | INFO | P02 | WROTE file: caleb_owens_01.txt
+2026-01-24 00:24:25 | INFO | P02 | Waiting 2 seconds...
+2026-01-24 00:24:27 | INFO | P02 | WROTE file: caleb_owens_02.txt
+2026-01-24 00:24:27 | INFO | P02 | Waiting 2 seconds...
+2026-01-24 00:24:29 | INFO | P02 | WROTE file: caleb_owens_03.txt
+2026-01-24 00:24:29 | INFO | P02 | Waiting 2 seconds...
+2026-01-24 00:24:31 | INFO | P02 | WROTE file: caleb_owens_04.txt
+2026-01-24 00:24:31 | INFO | P02 | Waiting 2 seconds...
+2026-01-24 00:24:33 | INFO | P02 | WROTE file: caleb_owens_05.txt
+2026-01-24 00:24:33 | INFO | P02 | Waiting 2 seconds...
+2026-01-24 00:24:35 | INFO | P02 | WROTE file: caleb_owens_06.txt
+2026-01-24 00:24:35 | INFO | P02 | Waiting 2 seconds...
+2026-01-24 00:24:37 | INFO | P02 | WROTE file: caleb_owens_07.txt
+2026-01-24 00:24:37 | INFO | P02 | Waiting 2 seconds...
+2026-01-24 00:24:39 | INFO | P02 | END main()
