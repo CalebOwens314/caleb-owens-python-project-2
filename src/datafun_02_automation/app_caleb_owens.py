@@ -15,10 +15,6 @@ Practice key Python skills:
   - list comprehension
   - while loop
 - standard Python entry point pattern (if __name__ == "__main__":)
-
-OBS:
-  This is your file to practice and customize.
-  Find the TODO comments, and as you complete each task, remove the TODO note.
 """
 
 
@@ -136,10 +132,6 @@ def create_files_from_list() -> None:
 
 
 def create_files_using_list_comprehension() -> None:
-    # TODO: Create a file for each item in a new list you transformed USING A LIST COMPREHENSION (do not use pets).
-    # TODO: Change the docstring, variable names, code, and log messages accordingly.
-    # TODO: Change the filename format to start with your name or alias.
-    # TODO: Customize the content of each created file.
     """Create files by transforming names using list comprehension.
 
     Arguments: None
@@ -179,9 +171,6 @@ def create_files_using_list_comprehension() -> None:
 
 
 def create_files_periodically() -> None:
-    # TODO: Create at least 5 files and less than 25 files with a delay between each creation.
-    # TODO: Change the filename format to start with your name or alias.
-    # TODO: Customize the content of each created file.
     """Create a small number of files with a delay between each creation.
 
     Arguments: None
